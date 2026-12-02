@@ -13,6 +13,7 @@ import {
   Facebook,
   Youtube,
   FileText,
+  Download,
 } from 'lucide-react';
 import { COMPANY_INFO } from '../data/products';
 
@@ -335,6 +336,16 @@ export const Gr8rFooter: React.FC<Gr8rFooterProps> = ({
                 >
                   <Briefcase className="w-3.5 h-3.5 text-[#F9BD03]" />
                   <span>CAREERS — WE'RE HIRING</span>
+                </a>
+              </li>
+              <li className="pt-0.5">
+                <a
+                  href="/assets/brochure/ROMAS_Corporate_Brochure.pdf"
+                  download="ROMAS_Corporate_Brochure.pdf"
+                  className="text-xs font-bold uppercase tracking-wider text-[#F9BD03] hover:text-[#ffffff] transition-colors flex items-center gap-1.5 cursor-pointer"
+                >
+                  <Download className="w-3.5 h-3.5 text-[#F9BD03]" />
+                  <span>DOWNLOAD BROCHURE (PDF)</span>
                 </a>
               </li>
               <li className="pt-2">

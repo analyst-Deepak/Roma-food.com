@@ -18,6 +18,7 @@ import {
   ChevronLeft,
   ChevronRight,
   Maximize2,
+  Download,
 } from 'lucide-react';
 
 interface Gr8rMenuProps {
@@ -496,6 +497,22 @@ Please share the catalog.`
             Engineered for master chocolatiers, fine patisseries, and culinary institutions across India.
             Swipe or click side cards to navigate through 3D space.
           </motion.p>
+
+          <motion.div
+            variants={{ hidden: { opacity: 0, y: 14 }, visible: { opacity: 1, y: 0 } }}
+            transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+            className="mt-5 flex justify-center"
+          >
+            <a
+              href="/assets/brochure/ROMAS_Corporate_Brochure.pdf"
+              download="ROMAS_Corporate_Brochure.pdf"
+              className="inline-flex items-center gap-2 px-5 py-2 rounded-full text-xs font-black uppercase tracking-wider bg-[#381A0E] hover:bg-[#1C0E07] text-[#FEE8B4] border border-[#C8912B]/60 hover:border-[#F9BD03] transition-all shadow-md hover:shadow-lg active:scale-95 cursor-pointer"
+              title="Download ROMAS Corporate Brochure (PDF)"
+            >
+              <Download className="w-3.5 h-3.5 text-[#F9BD03]" />
+              <span>Download Brochure</span>
+            </a>
+          </motion.div>
         </motion.div>
 
         {/* =========================================================================

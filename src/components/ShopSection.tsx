@@ -1,5 +1,5 @@
 import React, { useState, useMemo, useEffect } from 'react';
-import { Search, LayoutGrid, List } from 'lucide-react';
+import { Search, LayoutGrid, List, Download } from 'lucide-react';
 import { ECOMMERCE_PRODUCTS } from '../data/ecommerceProducts';
 import { EcommerceCategory, EcommerceProduct } from '../types/ecommerce';
 import { ProductCard3D } from './ProductCard3D';
@@ -112,11 +112,20 @@ export const ShopSection: React.FC<ShopSectionProps> = ({
             </div>
           </div>
 
-          <div className="flex items-center gap-2 sm:gap-3 text-xs font-sans">
+          <div className="flex flex-wrap items-center gap-2 sm:gap-3 text-xs font-sans">
+            <a
+              href="/assets/brochure/ROMAS_Corporate_Brochure.pdf"
+              download="ROMAS_Corporate_Brochure.pdf"
+              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#F9BD03] text-[#1C0E07] hover:bg-[#e5ad00] text-xs font-bold transition-all cursor-pointer shadow-xs active:scale-95"
+              title="Download ROMAS Corporate Brochure (PDF)"
+            >
+              <Download className="w-3.5 h-3.5" />
+              <span>Download Brochure</span>
+            </a>
             <button
               type="button"
               onClick={() => onNavigateHome?.('product-motion-banner')}
-              className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#1C0E07] text-[#F9BD03] hover:bg-[#381A0E] text-xs font-bold transition-all cursor-pointer shadow-xs active:scale-95"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#1C0E07] text-[#F9BD03] hover:bg-[#381A0E] text-xs font-bold transition-all cursor-pointer shadow-xs active:scale-95"
               title="Return to Motion Showcase on Home page"
             >
               <span>← Back</span>

@@ -10,6 +10,7 @@ import {
   Check,
   ArrowRight,
   ExternalLink,
+  Download,
 } from 'lucide-react';
 
 interface PackSlide {
@@ -673,8 +674,8 @@ Please share wholesale pricing & catalog.`
                   {activeSlide.slogan}
                 </h2>
 
-                {/* Direct Action: View Full Details & All Products */}
-                <div className="mt-3 sm:mt-5 flex items-center gap-3">
+                {/* Direct Action: View Full Details & All Products + Download Brochure */}
+                <div className="mt-3 sm:mt-5 flex flex-wrap items-center justify-center lg:justify-start gap-2.5 sm:gap-3">
                   <button
                     onClick={() => {
                       handleManualAction();
@@ -685,6 +686,16 @@ Please share wholesale pricing & catalog.`
                     <span>View All Products & Full Details</span>
                     <ArrowRight className="w-3.5 h-3.5 text-[#F9BD03]" />
                   </button>
+                  <a
+                    href="/assets/brochure/ROMAS_Corporate_Brochure.pdf"
+                    download="ROMAS_Corporate_Brochure.pdf"
+                    onClick={() => handleManualAction()}
+                    className="inline-flex items-center gap-2 px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs font-black uppercase tracking-wider bg-[#FEE8B4]/90 hover:bg-white text-[#1C0E07] border border-[#1C0E07]/20 hover:border-[#1C0E07]/50 transition-all shadow-md hover:shadow-lg active:scale-95 cursor-pointer"
+                    title="Download ROMAS Corporate Brochure (PDF)"
+                  >
+                    <Download className="w-3.5 h-3.5 text-[#8C4724]" />
+                    <span>Download Brochure</span>
+                  </a>
                 </div>
               </motion.div>
             </AnimatePresence>
